@@ -7,7 +7,7 @@ Trabalho em dupla da disciplina **Estruturas de Dados 2** (Prof. Edkallenn) — 
 - Luis Henrique
 
 ## Vídeo
-- [Link do vídeo no YouTube/TikTok/Kwai]
+- youtu.be/4498dph2T7w
 
 ## O que a implementação faz
 Árvore Binária de Busca de inteiros, sem valores repetidos, com:
